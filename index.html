@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merry Christmas - TechStore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono&family=Work+Sans:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="File CSS.css">
+</head>
+<body>
+  <canvas id="poster" aria-label="TechStore Merry Christmas poster with a binary tree"></canvas>
+
+  <button id="giftButton" class="gift-button" type="button" aria-haspopup="dialog" aria-controls="giftDialog" hidden>
+    Click me for gift
+  </button>
+
+  <dialog id="giftDialog" class="gift-dialog" aria-labelledby="giftTitle">
+    <div class="gift-dialog__panel">
+      <form method="dialog" class="gift-dialog__close-form">
+        <button class="gift-dialog__close" type="submit" aria-label="Close video">&times;</button>
+      </form>
+      <h2 id="giftTitle">A Christmas gift for you</h2>
+      <div class="gift-video">
+        <iframe
+          id="giftVideo"
+          title="Christmas gift video"
+          src="about:blank"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="JavaScript.js"></script>
+</body>
+</html>
